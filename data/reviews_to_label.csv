@@ -1,0 +1,12 @@
+reviews_to_label;;;;;
+text;stars;ground_truth_overall;ground_truth_gameplay;ground_truth_graphics;ground_truth_story
+The gameplay feels clunky but the story is amazing.;3.0;0.3;-1;-1;1
+Absolute masterpiece. Graphics are stunning and 60fps constant.;5.0;0.5;;1;
+Buggy mess. Crashed to desktop 3 times in an hour.;1.0;0;;;
+Great soundtrack, but the multiplayer is unbalanced.;4.0;0;;;
+I sunk 100 hours into this. Best RPG ever made.;5.0;1;1;;1
+The ending was disappointing, but the journey was worth it.;4.0;0.5;;;1
+Don't buy this until they patch the performance issues.;2.0;0;;;
+Average combat, average story. Wait for a sale.;3.0;0.5;1;;1
+Incredible world building. I got lost in the lore.;5.0;0.5;1;;1
+Microtransactions ruin the whole experience.;1.0;0;;;
