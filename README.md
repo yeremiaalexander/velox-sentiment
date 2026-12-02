@@ -1,0 +1,287 @@
+# Velox Sentiment | AI-Powered Customer Feedback Analytics
+
+### Local vs. Cloud LLMs — Comparative Performance & Business Intelligence Analysis
+
+**Python · Data Analytics · Generative AI · NLP · Business Intelligence**
+
+## Executive Summary
+
+How can businesses leverage AI to transform large volumes of unstructured customer feedback into actionable insights while balancing analytical reliability, processing speed and operational costs?
+
+Velox Sentiment is an end-to-end analytics project evaluating local and cloud-based Large Language Model (LLM) solutions for aspect-based sentiment analysis of restaurant customer reviews.
+
+The project benchmarks **Ollama (local)** and **Groq (cloud)** across sentiment scoring consistency, prediction coverage, operational efficiency and economic feasibility to support data-driven AI deployment decisions.
+
+### Key Results
+
+| Performance Indicator | Result |
+|---|---:|
+| Cloud processing speed advantage | 6.1× faster |
+| Projected processing time reduction | 83.7% |
+| Projected time saved per 50,000 reviews | 51.4 hours |
+| Estimated cloud API cost per 50,000 reviews | $11.67 |
+| Ollama ambience coverage advantage | +40.8 percentage points |
+| Overall inter-model Mean Absolute Error | 0.189 |
+
+**Strategic recommendation:** Pilot a hybrid AI deployment strategy that combines the operational efficiency of cloud-based inference with the broader prediction coverage of local inference.
+
+---
+
+## 1. Business Problem
+
+Businesses collect substantial amounts of customer feedback through online reviews. However, manually analyzing this information is time-consuming, difficult to scale and potentially inconsistent.
+
+While AI-powered sentiment analysis offers an opportunity to automate this process, selecting an appropriate AI solution requires more than evaluating its ability to generate responses.
+
+Organizations must consider several business-critical questions:
+
+- How consistently do different AI solutions interpret customer sentiment?
+- How comprehensively do they extract relevant customer feedback?
+- How quickly can they process large volumes of reviews?
+- What are the financial and operational implications of local versus cloud deployment?
+- Can a hybrid approach offer a better balance between analytical performance and operational efficiency?
+
+This project addresses these questions through quantitative analysis and business-oriented performance evaluation.
+
+## 2. Project Objectives
+
+- Transform unstructured restaurant reviews into structured sentiment data.
+- Evaluate sentiment scoring consistency across local and cloud-based AI solutions.
+- Establish a human-labeled reference dataset for evaluation.
+- Assess prediction coverage across five customer experience dimensions.
+- Identify and investigate significant scoring disagreements.
+- Benchmark processing speed and operational performance.
+- Simulate processing requirements and expenditure for 50,000 customer reviews.
+- Develop an evidence-based AI deployment recommendation.
+
+## 3. Technology Stack
+
+| Technology | Application |
+|---|---|
+| Python | Data processing and analytical workflows |
+| Pandas | Data manipulation, merging and aggregation |
+| NumPy | Numerical analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Ollama | Local LLM inference |
+| Groq API | Cloud-based LLM inference |
+| Jupyter Notebook | Exploratory analysis and experimentation |
+| Conda | Environment management |
+| Git & GitHub | Version control and documentation |
+
+## 4. Analytical Workflow
+
+**Customer Reviews → Human Reference Labels → AI Sentiment Extraction → Data Validation → Comparative Analysis → Operational Benchmarking → Business Recommendations**
+
+### Data Preparation & Validation
+
+- Structured customer reviews using unique review identifiers.
+- Prepared human-labeled reference data.
+- Combined local and cloud-generated sentiment predictions.
+- Evaluated missing predictions and review identifier consistency.
+- Used unique reference review IDs to prevent inflated prediction coverage.
+
+### Aspect-Based Sentiment Analysis
+
+Rather than assigning a single sentiment label to an entire review, the project evaluates five individual customer experience dimensions:
+
+| Aspect | Business Context |
+|---|---|
+| Food | Product quality, taste and customer satisfaction |
+| Service | Staff performance and service experience |
+| Price | Perceived value and affordability |
+| Ambience | Restaurant atmosphere and environment |
+| Overall | General customer experience |
+
+Sentiment scores range from **−1 (negative) to +1 (positive)**, with zero representing neutral sentiment.
+
+This approach enables businesses to identify specific operational improvement opportunities that may be overlooked by traditional overall sentiment analysis.
+
+## 5. Analytical Performance
+
+### 5.1 Sentiment Scoring Consistency
+
+Mean Absolute Error (MAE) was used to quantify the average absolute difference between sentiment scores generated by the two AI solutions.
+
+| Category | MAE | Disagreement |
+|---|---:|---|
+| Food | 0.206 | High |
+| Service | 0.194 | Moderate |
+| Price | 0.200 | Moderate |
+| Ambience | 0.275 | High |
+| Overall | 0.189 | Moderate |
+
+The overall MAE of **0.189** indicates moderate disagreement under the project's evaluation thresholds. Ambience exhibits the highest scoring disagreement, followed by food.
+
+The standard deviation of overall absolute score differences is approximately **0.172**, indicating variability in the level of agreement across individual reviews.
+
+**Business insight:** Different AI solutions may generate different customer satisfaction indicators from identical feedback. Businesses should account for this variability when using AI-generated sentiment scores to support operational decisions.
+
+### 5.2 Prediction Coverage
+
+Prediction coverage measures the proportion of unique reference reviews for which an AI solution generates a sentiment score for a particular category.
+
+The evaluation uses **49 unique reference reviews**.
+
+| Category | Ollama | Groq |
+|---|---:|---:|
+| Food | 95.9% | 93.9% |
+| Service | 61.2% | 63.3% |
+| Price | 8.2% | 8.2% |
+| Ambience | 65.3% | 24.5% |
+| Overall | 98.0% | 89.8% |
+
+Ollama demonstrates a substantial advantage in ambience prediction coverage, exceeding Groq by **40.8 percentage points**.
+
+**Business insight:** Relying exclusively on one AI solution may limit the breadth of customer experience insights available to management. However, higher prediction coverage does not necessarily indicate more accurate or relevant predictions.
+
+### 5.3 Qualitative Disagreement Analysis
+
+Individual predictions were investigated to understand how differently the AI solutions interpret customer feedback.
+
+| Customer Feedback | Ollama | Groq | Absolute Difference |
+|---|---:|---:|---:|
+| Mixed customer experience | +0.50 | −0.30 | 0.80 |
+| Underwhelming food experience | −0.70 | 0.00 | 0.70 |
+| Disappointing food experience | −0.90 | −0.50 | 0.40 |
+
+These examples demonstrate differences in sentiment direction and intensity, particularly when feedback contains nuanced or mixed customer experiences.
+
+The analysis highlights the importance of qualitative investigation alongside quantitative performance metrics.
+
+## 6. Operational Efficiency & Scalability
+
+### Processing Speed Benchmark
+
+| Performance Indicator | Ollama | Groq |
+|---|---:|---:|
+| Average processing time per review | 4.42 sec | 0.72 sec |
+| Projected time for 50,000 reviews | 61.4 hrs | 10.0 hrs |
+| Deployment | Local | Cloud |
+
+Groq processes reviews approximately **6.1 times faster** than Ollama in the observed experimental setup.
+
+The processing time distribution also indicates that Groq delivers more consistent response times, while Ollama exhibits greater variability and several latency outliers.
+
+### Production Workload Simulation
+
+To evaluate potential business scalability, a workload of 50,000 customer reviews was simulated using the observed average processing times.
+
+The projected results demonstrate:
+
+- **51.4 hours** of processing time saved.
+- **83.7%** reduction in processing duration.
+- Potential for shorter reporting cycles and faster access to customer insights.
+
+These results represent a sequential-processing simulation rather than an actual production deployment.
+
+## 7. Economic Evaluation
+
+The economic analysis evaluates the trade-off between cloud API expenditure and local computing requirements.
+
+| Cost Indicator | Ollama | Groq |
+|---|---|---|
+| External API expenditure | None for local inference | $11.67 projected |
+| Computing requirements | Local hardware | Cloud inference |
+| Projected processing duration | 61.4 hours | 10.0 hours |
+| Additional considerations | Electricity, hardware depreciation and maintenance | API pricing, connectivity and rate limits |
+
+The projected Groq API expenditure for 50,000 customer reviews is calculated using observed average token consumption and the following assumed pricing:
+
+- Input tokens: $0.075 per million tokens.
+- Output tokens: $0.30 per million tokens.
+
+The estimated API expenditure is **$11.67**, equivalent to approximately **$0.00023 per review**.
+
+**Business insight:** Although local inference eliminates external API charges, it requires longer hardware utilization. Cloud inference offers a potentially attractive trade-off between direct expenditure, processing speed and operational responsiveness.
+
+## 8. Strategic Business Recommendation
+
+Based on the analytical and operational findings, this project recommends piloting a hybrid AI deployment strategy.
+
+### Groq — Primary Processing
+
+- High-volume customer review analysis.
+- Routine sentiment reporting.
+- Business intelligence workflows requiring rapid processing.
+- Scalable customer feedback analysis.
+
+### Ollama — Complementary Analysis
+
+- Reassessment of unscored sentiment categories.
+- Additional analysis of ambience-related feedback.
+- Investigation of ambiguous customer experiences.
+- Local inference when data-handling requirements favor local processing.
+
+### Continuous Performance Monitoring
+
+- Sentiment scoring consistency.
+- Prediction coverage.
+- Processing latency.
+- Operational expenditure.
+- Agreement with human reference labels.
+
+The proposed strategy aims to combine cloud processing efficiency with broader local prediction coverage, supporting more comprehensive and timely business intelligence.
+
+## 9. Data Quality & Evaluation Limitations
+
+Responsible AI evaluation requires transparency about methodological limitations.
+
+- The comparative evaluation is based on 49 unique reference reviews, limiting generalizability.
+- Inter-model MAE measures scoring disagreement rather than absolute accuracy against human judgment.
+- Prediction coverage does not independently establish recall or prediction correctness.
+- The MAE interpretation thresholds are project-specific rather than universal standards.
+- Processing times and API expenditure for 50,000 reviews are extrapolated estimates.
+- Operational performance depends on hardware, model configuration, connectivity and workload characteristics.
+- The recommended hybrid deployment strategy has not yet been experimentally validated.
+
+Future improvements include expanding the labeled dataset, evaluating agreement with human annotations, investigating aspect-level precision and recall, measuring hardware energy consumption and experimentally validating the hybrid approach.
+
+## 10. Repository Structure
+
+**data/**
+
+Contains customer reviews, human-labeled reference data, AI sentiment predictions and operational metadata.
+
+**notebooks/**
+
+- Aspect_Based_Food.ipynb — Aspect-based sentiment analysis.
+- ground truth .ipynb — Human reference data preparation.
+- Restaurant_review_groq.ipynb — Cloud-based sentiment extraction.
+- Human VS AI Restaurant Accuracy Metrics.ipynb — Human versus AI evaluation.
+- Ollama VS Groq Restaurant Accuracy Metrics.ipynb — Comparative analytical performance.
+- Operational_metrics_Ollama_Groq.ipynb — Processing speed, scalability and economic analysis.
+
+**environment.yml** — Project dependencies and environment configuration.
+
+**Final Report (PDF)** — Executive summary, analytical findings and strategic business recommendations.
+
+**.gitignore** — Excludes local credentials, supplementary materials and temporary files.
+
+## 11. Skills Demonstrated
+
+### Data Analytics
+
+Data cleaning, data validation, exploratory data analysis, statistical analysis, performance benchmarking and data visualization.
+
+### Artificial Intelligence
+
+Large Language Models, Natural Language Processing, aspect-based sentiment analysis, local and cloud inference, AI performance evaluation and qualitative error analysis.
+
+### Business Analytics
+
+Operational efficiency analysis, cost estimation, scalability assessment, customer experience analytics and evidence-based strategic recommendations.
+
+## 12. About the Author
+
+**Yeremia Alexander**
+
+Data Analytics & AI professional in training with an academic background in Economics and a Master's degree in International Marketing.
+
+My interests lie at the intersection of data analytics, artificial intelligence and business strategy, with a particular focus on transforming complex data into meaningful insights that support business decisions.
+
+Currently seeking a mandatory internship in Data Analytics, Business Analytics, Business Intelligence or Applied AI in Germany, where I can contribute analytical thinking, technical skills and a business-oriented perspective.
+
+---
+
+*This project demonstrates the application of data analytics and AI not only to solve technical problems, but also to support informed business decisions.*
