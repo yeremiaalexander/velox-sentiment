@@ -23,3 +23,6 @@ venv/
 
 # Temporary Office files
 ~$*
+
+# Exclude editable report
+Report.docx
